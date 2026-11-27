@@ -2,7 +2,7 @@
 
 Aplikasi web untuk membangkitkan pasangan kunci ECDSA, menandatangani dokumen, dan memverifikasi keaslian dokumen. Seluruh proses kriptografi berjalan **di browser** menggunakan **Web Crypto API**; kunci privat tidak pernah dikirim ke server.
 
-- **Demo:** https://LINK-VERCEL-KAMU
+- **Demo:** https://ttd-digital-ecdsa.vercel.app
 - **Video demo:** https://LINK-YOUTUBE-KAMU
 
 ## Fitur
