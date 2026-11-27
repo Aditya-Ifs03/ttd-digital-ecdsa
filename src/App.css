@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
+.container { max-width: 900px; margin: 0 auto; padding: 24px 16px 64px; }
+header h1 { margin: 0 0 4px; font-size: 1.8rem; }
+.muted { color: #94a3b8; font-size: 0.92rem; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+.tab { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; }
+.tab.active { background: #2563eb; color: white; border-color: #2563eb; }
+.card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 20px; }
+.card h2 { margin-top: 0; }
+.label { display: block; font-size: 0.85rem; color: #94a3b8; margin: 14px 0 6px; }
+input, select { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #e2e8f0; }
+input[type="file"] { padding: 8px; }
+.file-input small { display: block; color: #64748b; margin-top: 4px; }
+button { padding: 10px 16px; border-radius: 8px; border: none; background: #2563eb; color: white; cursor: pointer; font-weight: 600; }
+button:hover { filter: brightness(1.1); }
+button.secondary { background: #334155; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.status { margin-top: 14px; }
+.status.error, .bad { color: #f87171; }
+.ok { color: #4ade80; }
+.inspector { margin-top: 18px; background: #0b1220; border: 1px dashed #334155; border-radius: 10px; padding: 14px; }
+.inspector h3 { margin: 0 0 8px; font-size: 1rem; }
+.field { margin-bottom: 10px; }
+.mono { display: block; font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; white-space: pre-wrap; word-break: break-all; background: #020617; padding: 8px; border-radius: 6px; color: #a5f3fc; }
+.diff { color: #f87171; font-weight: 700; background: #450a0a; }
+.banner { margin-top: 18px; padding: 16px; border-radius: 10px; font-size: 1.15rem; font-weight: 700; text-align: center; }
+.banner.valid { background: #14532d; color: #bbf7d0; border: 1px solid #22c55e; }
+.banner.invalid { background: #7f1d1d; color: #fecaca; border: 1px solid #ef4444; }
